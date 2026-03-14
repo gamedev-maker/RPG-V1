@@ -1,0 +1,14 @@
+import pygame
+
+# --- CONFIGURAÇÕES DE TELA ---
+WIDTH, HEIGHT = 1000, 600
+SPRITE_SCALING = (80, 110)
+ANIMATION_SPEED = 150
+
+# --- CORES ---
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+GOLD = (255, 215, 0)
+GRAY_DARK = (20, 20, 20)
+RED = (255, 0, 0)
+GREEN = (0, 200, 0)
